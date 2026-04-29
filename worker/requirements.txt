@@ -1,0 +1,3 @@
+confluent-kafka
+redis
+prometheus_client
